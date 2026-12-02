@@ -1,1 +1,246 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102d50">
+  <meta name="description" content="منصة آبو فون لبيع وصيانة الهواتف الذكية والإكسسوارات وقطع الغيار، مع خدمة الطلب والتوصيل داخل نواكشوط.">
+  <title>ABOU PHONE | عالمك mobile</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f5f7fa;
+      color: #172b43;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #102d50;
+      color: white;
+      padding: 17px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 48px;
+      height: 48px;
+      background: white;
+      color: #102d50;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      font-size: 27px;
+    }
+
+    .brand h1 {
+      font-size: 23px;
+      letter-spacing: 1px;
+    }
+
+    .brand p {
+      color: #b9d9f2;
+      font-size: 12px;
+    }
+
+    .header-note {
+      font-size: 13px;
+      color: #dceafa;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #102d50, #17618c);
+      color: white;
+      padding: 65px 7%;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: clamp(27px, 5vw, 42px);
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      color: #e0edf8;
+      margin-bottom: 25px;
+    }
+
+    .hero a {
+      display: inline-block;
+      background: #69c9ed;
+      color: #102d50;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 9px;
+      font-weight: bold;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 38px auto;
+    }
+
+    .section-title {
+      font-size: 23px;
+      margin-bottom: 20px;
+      color: #102d50;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 15px;
+    }
+
+    .category {
+      background: white;
+      padding: 22px 12px;
+      border-radius: 13px;
+      text-align: center;
+      box-shadow: 0 3px 14px #102d5010;
+    }
+
+    .category .symbol {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    .category h3 {
+      font-size: 15px;
+    }
+
+    .welcome {
+      background: white;
+      border-radius: 14px;
+      padding: 25px;
+      margin-top: 35px;
+      box-shadow: 0 3px 14px #102d5010;
+    }
+
+    .welcome h2 {
+      color: #102d50;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #102d50;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 45px;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: #d2e2f1;
+    }
+
+    @media (max-width: 500px) {
+      header {
+        padding: 14px 5%;
+      }
+
+      .brand h1 {
+        font-size: 20px;
+      }
+
+      .hero {
+        padding: 48px 5%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">
+      <div class="logo">📱</div>
+      <div>
+        <h1>ABOU PHONE</h1>
+        <p>Votre univers mobile</p>
+      </div>
+    </div>
+
+    <div class="header-note">
+      📍 التوصيل داخل نواكشوط
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>مرحباً بكم في ABOU PHONE</h2>
+    <p>كل ما يحتاجه هاتفك في مكان واحد</p>
+    <a href="#categories">اكتشف منتجاتنا</a>
+  </section>
+
+  <main class="container" id="categories">
+
+    <h2 class="section-title">أقسام المتجر</h2>
+
+    <div class="categories">
+
+      <div class="category">
+        <div class="symbol">📱</div>
+        <h3>الهواتف الجديدة</h3>
+      </div>
+
+      <div class="category">
+        <div class="symbol">📲</div>
+        <h3>الهواتف المستعملة</h3>
+      </div>
+
+      <div class="category">
+        <div class="symbol">🎧</div>
+        <h3>الإكسسوارات</h3>
+      </div>
+
+      <div class="category">
+        <div class="symbol">🔧</div>
+        <h3>قطع الغيار</h3>
+      </div>
+
+      <div class="category">
+        <div class="symbol">🛠️</div>
+        <h3>خدمات الصيانة</h3>
+      </div>
+
+    </div>
+
+    <section class="welcome">
+      <h2>آبو فون.. عالمك المحمول</h2>
+      <p>
+        منصة متخصصة في بيع الهواتف الذكية والإكسسوارات
+        وقطع الغيار، وتقديم خدمات الصيانة.
+        نوفر لكم تجربة طلب سهلة، مع إمكانية الاستلام من المحل
+        أو التوصيل داخل نواكشوط.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <h3>ABOU PHONE</h3>
+    <p>Votre univers mobile</p>
+    <p>جميع الحقوق محفوظة © 2026</p>
+  </footer>
+
+</body>
+</html>
