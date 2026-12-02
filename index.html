@@ -2,245 +2,557 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#102d50">
-  <meta name="description" content="منصة آبو فون لبيع وصيانة الهواتف الذكية والإكسسوارات وقطع الغيار، مع خدمة الطلب والتوصيل داخل نواكشوط.">
-  <title>ABOU PHONE | عالمك mobile</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102d50">
+<meta name="description" content="ABOU PHONE - بيع الهواتف والإكسسوارات والصيانة في نواكشوط">
+<title>ABOU PHONE | Votre univers mobile</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: Tahoma, Arial, sans-serif;
-      background: #f5f7fa;
-      color: #172b43;
-      line-height: 1.7;
-    }
-
-    header {
-      background: #102d50;
-      color: white;
-      padding: 17px 6%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 15px;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .logo {
-      width: 48px;
-      height: 48px;
-      background: white;
-      color: #102d50;
-      border-radius: 13px;
-      display: grid;
-      place-items: center;
-      font-size: 27px;
-    }
-
-    .brand h1 {
-      font-size: 23px;
-      letter-spacing: 1px;
-    }
-
-    .brand p {
-      color: #b9d9f2;
-      font-size: 12px;
-    }
-
-    .header-note {
-      font-size: 13px;
-      color: #dceafa;
-    }
-
-    .hero {
-      background: linear-gradient(120deg, #102d50, #17618c);
-      color: white;
-      padding: 65px 7%;
-      text-align: center;
-    }
-
-    .hero h2 {
-      font-size: clamp(27px, 5vw, 42px);
-      margin-bottom: 14px;
-    }
-
-    .hero p {
-      color: #e0edf8;
-      margin-bottom: 25px;
-    }
-
-    .hero a {
-      display: inline-block;
-      background: #69c9ed;
-      color: #102d50;
-      text-decoration: none;
-      padding: 12px 28px;
-      border-radius: 9px;
-      font-weight: bold;
-    }
-
-    .container {
-      width: 90%;
-      max-width: 1100px;
-      margin: 38px auto;
-    }
-
-    .section-title {
-      font-size: 23px;
-      margin-bottom: 20px;
-      color: #102d50;
-    }
-
-    .categories {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
-      gap: 15px;
-    }
-
-    .category {
-      background: white;
-      padding: 22px 12px;
-      border-radius: 13px;
-      text-align: center;
-      box-shadow: 0 3px 14px #102d5010;
-    }
-
-    .category .symbol {
-      font-size: 32px;
-      margin-bottom: 8px;
-    }
-
-    .category h3 {
-      font-size: 15px;
-    }
-
-    .welcome {
-      background: white;
-      border-radius: 14px;
-      padding: 25px;
-      margin-top: 35px;
-      box-shadow: 0 3px 14px #102d5010;
-    }
-
-    .welcome h2 {
-      color: #102d50;
-      margin-bottom: 10px;
-    }
-
-    footer {
-      background: #102d50;
-      color: white;
-      text-align: center;
-      padding: 25px 15px;
-      margin-top: 45px;
-    }
-
-    footer p {
-      font-size: 13px;
-      color: #d2e2f1;
-    }
-
-    @media (max-width: 500px) {
-      header {
-        padding: 14px 5%;
-      }
-
-      .brand h1 {
-        font-size: 20px;
-      }
-
-      .hero {
-        padding: 48px 5%;
-      }
-    }
-  </style>
+<style>
+:root {
+  --navy:#102d50;
+  --blue:#17618c;
+  --sky:#69c9ed;
+  --bg:#f4f7fb;
+  --white:#fff;
+  --text:#20334a;
+  --muted:#718096;
+  --border:#e4eaf1;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+body {
+  font-family:Tahoma,Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+}
+button,input,select {font:inherit}
+button {cursor:pointer}
+header {
+  background:var(--navy);
+  color:white;
+  padding:14px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+.brand {display:flex;align-items:center;gap:10px}
+.logo {
+  background:white;color:var(--navy);
+  width:45px;height:45px;border-radius:12px;
+  display:grid;place-items:center;font-size:25px;
+}
+.brand h1 {font-size:21px;letter-spacing:1px}
+.brand small {display:block;color:#b9d9f2;font-size:11px}
+.cart-button {
+  background:var(--sky);color:var(--navy);
+  border:0;border-radius:9px;padding:10px 15px;
+  font-weight:bold;
+}
+.hero {
+  background:linear-gradient(120deg,#102d50,#17618c);
+  color:white;text-align:center;padding:55px 6%;
+}
+.hero h2 {font-size:clamp(27px,5vw,40px);margin-bottom:10px}
+.hero p {color:#e0edf8;margin-bottom:22px}
+.hero a {
+  display:inline-block;background:var(--sky);
+  color:var(--navy);text-decoration:none;
+  padding:10px 24px;border-radius:8px;font-weight:bold;
+}
+.features {
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:10px;padding:18px 5%;background:white;
+  text-align:center;font-size:13px;
+}
+.feature {padding:8px 2px}
+.container {width:92%;max-width:1150px;margin:32px auto}
+.section-title {font-size:22px;color:var(--navy);margin-bottom:17px}
+.search-row {display:flex;gap:10px;margin-bottom:17px}
+.search-row input {
+  width:100%;padding:12px;border:1px solid var(--border);
+  border-radius:9px;background:white;outline:none;
+}
+.filters {display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filter {
+  border:1px solid var(--border);background:white;
+  color:var(--navy);padding:8px 13px;border-radius:20px;
+  font-size:13px;
+}
+.filter.active {background:var(--navy);color:white}
+.products {
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:16px;
+}
+.product {
+  background:white;border:1px solid var(--border);
+  border-radius:13px;overflow:hidden;
+  box-shadow:0 3px 12px #102d5009;
+}
+.product img {
+  width:100%;height:175px;object-fit:contain;
+  background:#f7f9fc;padding:12px;
+}
+.product-info {padding:13px}
+.product-info h3 {font-size:16px;margin-bottom:3px}
+.product-info p {font-size:12px;color:var(--muted)}
+.price {color:var(--blue);font-weight:bold;font-size:17px;margin:9px 0}
+.add-button {
+  width:100%;background:var(--navy);color:white;
+  border:0;border-radius:8px;padding:10px;font-weight:bold;
+}
+.add-button:hover {background:var(--blue)}
+.empty {
+  grid-column:1/-1;text-align:center;
+  padding:35px;background:white;border-radius:12px;
+  color:var(--muted);
+}
+.info-box {
+  background:white;padding:22px;border-radius:13px;
+  margin-top:30px;border:1px solid var(--border);
+}
+.info-box h2 {color:var(--navy);font-size:20px;margin-bottom:8px}
+footer {
+  background:var(--navy);color:white;text-align:center;
+  padding:25px 15px;margin-top:45px;
+}
+footer small {color:#cbd9e8}
+.overlay {
+  display:none;position:fixed;inset:0;
+  background:#07182dcc;z-index:20;
+  justify-content:center;align-items:center;padding:12px;
+}
+.overlay.show {display:flex}
+.modal {
+  background:white;width:100%;max-width:520px;
+  max-height:92vh;overflow:auto;border-radius:15px;
+  padding:20px;
+}
+.modal-head {
+  display:flex;justify-content:space-between;
+  align-items:center;margin-bottom:15px;
+}
+.modal-head h2 {color:var(--navy);font-size:20px}
+.close {
+  border:0;background:#edf2f7;border-radius:8px;
+  width:35px;height:35px;font-size:20px;
+}
+.cart-line {
+  display:flex;justify-content:space-between;
+  gap:10px;align-items:center;padding:12px 0;
+  border-bottom:1px solid var(--border);
+}
+.cart-line small {display:block;color:var(--muted)}
+.quantity {display:flex;align-items:center;gap:8px}
+.quantity button {
+  border:0;background:#edf2f7;width:27px;height:27px;
+  border-radius:6px;
+}
+.remove {
+  border:0;background:none;color:#c0392b;font-size:12px;
+}
+.total {
+  display:flex;justify-content:space-between;
+  font-weight:bold;color:var(--navy);
+  padding:15px 0;font-size:18px;
+}
+.form-group {margin:13px 0}
+.form-group label {display:block;font-size:13px;margin-bottom:5px}
+.form-group input,.form-group select,.form-group textarea {
+  width:100%;padding:11px;border:1px solid var(--border);
+  border-radius:8px;background:white;outline:none;
+}
+.form-group textarea {min-height:75px;resize:vertical}
+.primary {
+  width:100%;padding:12px;background:var(--navy);
+  color:white;border:0;border-radius:9px;font-weight:bold;
+}
+.secondary {
+  width:100%;padding:11px;background:#edf2f7;
+  color:var(--navy);border:0;border-radius:9px;margin-top:8px;
+}
+.notice {
+  background:#fff7df;color:#765515;
+  padding:10px;border-radius:8px;font-size:12px;margin:12px 0;
+}
+.success {text-align:center;padding:20px 5px}
+.success .symbol {font-size:42px}
+.success h2 {color:#16804a;margin:10px 0}
+@media(max-width:850px) {
+  .products {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:450px) {
+  .brand h1 {font-size:18px}
+  .hero {padding:43px 5%}
+  .products {gap:10px}
+  .product img {height:145px}
+  .product-info {padding:10px}
+  .product-info h3 {font-size:14px}
+  .price {font-size:15px}
+  .features {font-size:11px}
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="brand">
-      <div class="logo">📱</div>
-      <div>
-        <h1>ABOU PHONE</h1>
-        <p>Votre univers mobile</p>
-      </div>
+<header>
+  <div class="brand">
+    <div class="logo">📱</div>
+    <div>
+      <h1>ABOU PHONE</h1>
+      <small>Votre univers mobile</small>
     </div>
+  </div>
+  <button class="cart-button" onclick="openCart()">
+    🛒 السلة (<span id="cartCount">0</span>)
+  </button>
+</header>
 
-    <div class="header-note">
-      📍 التوصيل داخل نواكشوط
-    </div>
-  </header>
+<section class="hero">
+  <h2>مرحباً بكم في ABOU PHONE</h2>
+  <p>كل ما يحتاجه هاتفك في مكان واحد</p>
+  <a href="#products">اكتشف منتجاتنا</a>
+</section>
 
-  <section class="hero">
-    <h2>مرحباً بكم في ABOU PHONE</h2>
-    <p>كل ما يحتاجه هاتفك في مكان واحد</p>
-    <a href="#categories">اكتشف منتجاتنا</a>
+<section class="features">
+  <div class="feature">🚚<br>توصيل داخل نواكشوط</div>
+  <div class="feature">🏪<br>الاستلام من المحل</div>
+  <div class="feature">🔧<br>خدمات الصيانة</div>
+</section>
+
+<main class="container" id="products">
+  <h2 class="section-title">منتجاتنا</h2>
+
+  <div class="search-row">
+    <input id="search" type="search" placeholder="ابحث عن هاتف أو منتج..." oninput="renderProducts()">
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-category="الكل" onclick="setCategory('الكل',this)">الكل</button>
+    <button class="filter" data-category="هواتف جديدة" onclick="setCategory('هواتف جديدة',this)">هواتف جديدة</button>
+    <button class="filter" data-category="هواتف مستعملة" onclick="setCategory('هواتف مستعملة',this)">هواتف مستعملة</button>
+    <button class="filter" data-category="إكسسوارات" onclick="setCategory('إكسسوارات',this)">إكسسوارات</button>
+  </div>
+
+  <div class="products" id="productsList"></div>
+
+  <section class="info-box">
+    <h2>ABOU PHONE – Votre univers mobile</h2>
+    <p>متجر متخصص في بيع الهواتف الجديدة والمستعملة والإكسسوارات وقطع الغيار، مع تقديم خدمات الصيانة.</p>
+    <p>نوفر إمكانية الاستلام من المحل أو التوصيل داخل نواكشوط.</p>
   </section>
+</main>
 
-  <main class="container" id="categories">
+<footer>
+  <h3>ABOU PHONE</h3>
+  <p>Votre univers mobile</p>
+  <small>جميع الحقوق محفوظة © 2026</small>
+</footer>
 
-    <h2 class="section-title">أقسام المتجر</h2>
+<!-- نافذة السلة -->
+<div class="overlay" id="cartOverlay" onclick="outsideClose(event,'cartOverlay')">
+  <div class="modal">
+    <div class="modal-head">
+      <h2>سلة المشتريات</h2>
+      <button class="close" onclick="closeModal('cartOverlay')">×</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="total">
+      <span>الإجمالي</span>
+      <span id="cartTotal">0 MRU</span>
+    </div>
+    <button class="primary" onclick="goCheckout()">متابعة وإتمام الطلب</button>
+    <button class="secondary" onclick="closeModal('cartOverlay')">مواصلة التسوق</button>
+  </div>
+</div>
 
-    <div class="categories">
-
-      <div class="category">
-        <div class="symbol">📱</div>
-        <h3>الهواتف الجديدة</h3>
-      </div>
-
-      <div class="category">
-        <div class="symbol">📲</div>
-        <h3>الهواتف المستعملة</h3>
-      </div>
-
-      <div class="category">
-        <div class="symbol">🎧</div>
-        <h3>الإكسسوارات</h3>
-      </div>
-
-      <div class="category">
-        <div class="symbol">🔧</div>
-        <h3>قطع الغيار</h3>
-      </div>
-
-      <div class="category">
-        <div class="symbol">🛠️</div>
-        <h3>خدمات الصيانة</h3>
-      </div>
-
+<!-- نافذة إتمام الطلب -->
+<div class="overlay" id="checkoutOverlay" onclick="outsideClose(event,'checkoutOverlay')">
+  <div class="modal">
+    <div class="modal-head">
+      <h2>إتمام الطلب</h2>
+      <button class="close" onclick="closeModal('checkoutOverlay')">×</button>
     </div>
 
-    <section class="welcome">
-      <h2>آبو فون.. عالمك المحمول</h2>
-      <p>
-        منصة متخصصة في بيع الهواتف الذكية والإكسسوارات
-        وقطع الغيار، وتقديم خدمات الصيانة.
-        نوفر لكم تجربة طلب سهلة، مع إمكانية الاستلام من المحل
-        أو التوصيل داخل نواكشوط.
-      </p>
-    </section>
+    <form id="orderForm">
+      <div class="form-group">
+        <label for="customerName">اسم الزبون</label>
+        <input id="customerName" required placeholder="أدخل اسمك">
+      </div>
 
-  </main>
+      <div class="form-group">
+        <label for="customerPhone">رقم الهاتف</label>
+        <input id="customerPhone" type="tel" required placeholder="أدخل رقم هاتفك">
+      </div>
 
-  <footer>
-    <h3>ABOU PHONE</h3>
-    <p>Votre univers mobile</p>
-    <p>جميع الحقوق محفوظة © 2026</p>
-  </footer>
+      <div class="form-group">
+        <label for="delivery">طريقة الاستلام</label>
+        <select id="delivery" onchange="toggleAddress()">
+          <option value="التوصيل داخل نواكشوط">التوصيل داخل نواكشوط</option>
+          <option value="الاستلام من المحل">الاستلام من المحل</option>
+        </select>
+      </div>
+
+      <div class="form-group" id="addressGroup">
+        <label for="address">عنوان التوصيل</label>
+        <textarea id="address" placeholder="الحي، الشارع، وأقرب معلم"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="payment">طريقة الدفع</label>
+        <select id="payment">
+          <option value="نقداً عند الاستلام">نقداً عند الاستلام</option>
+          <option value="نقداً في المحل">نقداً في المحل</option>
+          <option value="تحويل بنكي أو عبر تطبيق دفع">تحويل بنكي أو عبر تطبيق دفع</option>
+          <option value="دفع إلكتروني">دفع إلكتروني (عند تفعيل الخدمة)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="notes">ملاحظات إضافية (اختياري)</label>
+        <textarea id="notes" placeholder="أي تفاصيل إضافية حول طلبك"></textarea>
+      </div>
+
+      <div class="total">
+        <span>إجمالي المنتجات</span>
+        <span id="checkoutTotal">0 MRU</span>
+      </div>
+
+      <div class="notice">
+        هذه نسخة تجريبية. لن يتم إرسال طلب حقيقي إلى المحل في هذه المرحلة، وسيتم تفعيل استقبال الطلبات بعد ربط قاعدة البيانات.
+      </div>
+
+      <button class="primary" type="submit">تأكيد الطلب التجريبي</button>
+    </form>
+  </div>
+</div>
+
+<!-- نتيجة الطلب التجريبي -->
+<div class="overlay" id="successOverlay">
+  <div class="modal success">
+    <div class="symbol">✅</div>
+    <h2>تم إنشاء طلب تجريبي!</h2>
+    <p id="successMessage"></p>
+    <p class="notice">هذا رقم تجريبي للعرض فقط، ولم يصل الطلب إلى المحل بعد.</p>
+    <button class="primary" onclick="finishOrder()">العودة إلى المتجر</button>
+  </div>
+</div>
+
+<script>
+const products = [
+  {
+    id:1,
+    name:"iPhone 13",
+    category:"هواتف مستعملة",
+    description:"هاتف مستعمل – حالة جيدة",
+    price:12000,
+    image:"https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600"
+  },
+  {
+    id:2,
+    name:"Samsung Galaxy A15",
+    category:"هواتف جديدة",
+    description:"هاتف جديد",
+    price:8500,
+    image:"https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=600"
+  },
+  {
+    id:3,
+    name:"سماعات لاسلكية",
+    category:"إكسسوارات",
+    description:"سماعات لاسلكية",
+    price:1200,
+    image:"https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600"
+  },
+  {
+    id:4,
+    name:"شاحن سريع",
+    category:"إكسسوارات",
+    description:"شاحن USB سريع",
+    price:800,
+    image:"https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600"
+  }
+];
+
+let cart = [];
+let activeCategory = "الكل";
+
+const formatPrice = value =>
+  new Intl.NumberFormat("fr-FR").format(value) + " MRU";
+
+function renderProducts() {
+  const search = document.getElementById("search").value.trim().toLowerCase();
+  const list = products.filter(p =>
+    (activeCategory === "الكل" || p.category === activeCategory) &&
+    (p.name.toLowerCase().includes(search) ||
+     p.category.toLowerCase().includes(search))
+  );
+
+  const container = document.getElementById("productsList");
+
+  if (!list.length) {
+    container.innerHTML = '<div class="empty">لا توجد منتجات مطابقة لبحثك.</div>';
+    return;
+  }
+
+  container.innerHTML = list.map(p => `
+    <article class="product">
+      <img src="${p.image}" alt="${p.name}" loading="lazy"
+           onerror="this.src='https://placehold.co/400x300?text=ABOU+PHONE'">
+      <div class="product-info">
+        <h3>${p.name}</h3>
+        <p>${p.description}</p>
+        <div class="price">${formatPrice(p.price)}</div>
+        <button class="add-button" onclick="addToCart(${p.id})">
+          إضافة إلى السلة
+        </button>
+      </div>
+    </article>
+  `).join("");
+}
+
+function setCategory(category, button) {
+  activeCategory = category;
+  document.querySelectorAll(".filter").forEach(b => b.classList.remove("active"));
+  button.classList.add("active");
+  renderProducts();
+}
+
+function addToCart(id) {
+  const product = products.find(p => p.id === id);
+  const item = cart.find(p => p.id === id);
+
+  if (item) item.quantity++;
+  else cart.push({...product, quantity:1});
+
+  updateCart();
+  alert("تمت إضافة المنتج إلى السلة");
+}
+
+function updateCart() {
+  const count = cart.reduce((sum,p) => sum + p.quantity,0);
+  document.getElementById("cartCount").textContent = count;
+
+  const total = cart.reduce((sum,p) => sum + p.price*p.quantity,0);
+  document.getElementById("cartTotal").textContent = formatPrice(total);
+  document.getElementById("checkoutTotal").textContent = formatPrice(total);
+
+  const area = document.getElementById("cartItems");
+
+  if (!cart.length) {
+    area.innerHTML = '<div class="empty">سلة المشتريات فارغة.</div>';
+    return;
+  }
+
+  area.innerHTML = cart.map(p => `
+    <div class="cart-line">
+      <div>
+        <strong>${p.name}</strong>
+        <small>${formatPrice(p.price)} × ${p.quantity}</small>
+        <button class="remove" onclick="removeItem(${p.id})">حذف المنتج</button>
+      </div>
+      <div class="quantity">
+        <button onclick="changeQuantity(${p.id},-1)">−</button>
+        <strong>${p.quantity}</strong>
+        <button onclick="changeQuantity(${p.id},1)">+</button>
+      </div>
+    </div>
+  `).join("");
+}
+
+function changeQuantity(id, amount) {
+  const item = cart.find(p => p.id === id);
+  if (!item) return;
+  item.quantity += amount;
+  if (item.quantity <= 0) removeItem(id);
+  else updateCart();
+}
+
+function removeItem(id) {
+  cart = cart.filter(p => p.id !== id);
+  updateCart();
+}
+
+function openCart() {
+  updateCart();
+  document.getElementById("cartOverlay").classList.add("show");
+}
+
+function closeModal(id) {
+  document.getElementById(id).classList.remove("show");
+}
+
+function outsideClose(event,id) {
+  if (event.target.id === id) closeModal(id);
+}
+
+function goCheckout() {
+  if (!cart.length) {
+    alert("أضف منتجاً واحداً على الأقل إلى السلة.");
+    return;
+  }
+  closeModal("cartOverlay");
+  updateCart();
+  document.getElementById("checkoutOverlay").classList.add("show");
+}
+
+function toggleAddress() {
+  const delivery = document.getElementById("delivery").value;
+  const group = document.getElementById("addressGroup");
+  const address = document.getElementById("address");
+
+  group.style.display = delivery.includes("التوصيل") ? "block" : "none";
+  address.required = delivery.includes("التوصيل");
+}
+
+document.getElementById("orderForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const delivery = document.getElementById("delivery").value;
+  const payment = document.getElementById("payment").value;
+  const address = document.getElementById("address").value.trim();
+
+  if (!name || !phone) {
+    alert("يرجى إدخال الاسم ورقم الهاتف.");
+    return;
+  }
+
+  if (delivery.includes("التوصيل") && !address) {
+    alert("يرجى إدخال عنوان التوصيل.");
+    return;
+  }
+
+  const total = cart.reduce((sum,p) => sum + p.price*p.quantity,0);
+  const demoNumber = "DEMO-" + Date.now().toString().slice(-6);
+
+  document.getElementById("successMessage").textContent =
+    "رقم الطلب التجريبي: " + demoNumber +
+    " — إجمالي المنتجات: " + formatPrice(total);
+
+  closeModal("checkoutOverlay");
+  document.getElementById("successOverlay").classList.add("show");
+});
+
+function finishOrder() {
+  closeModal("successOverlay");
+  cart = [];
+  document.getElementById("orderForm").reset();
+  toggleAddress();
+  updateCart();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+renderProducts();
+updateCart();
+toggleAddress();
+</script>
 
 </body>
 </html>
